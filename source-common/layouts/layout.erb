@@ -78,7 +78,7 @@
               <li class="item <%= "active" if page_classes.include?("blog") %>"><%= af_localized_link_to "Blog", "/blog.html" %></li>
               <li class="item <%= "active" if page_classes.include?("community") %>"><%= af_localized_link_to "Community", "/community.html" %></li>
               <li class="item <%= "active" if page_classes.include?("about") %>"><%= af_localized_link_to "About", "/about.html" %></li>
-	      <li class="item <%= "active" if page_classes.include?("GitHub") %>"><%= af_localized_link_to "GitHub", "https://github.com/ApacheFriends" %></li>
+              <li class="item"><%= link_to "GitHub", "https://github.com/ApacheFriends" %></li>
             </ul>
             <!-- Right Nav Section -->
             <ul class="right">
