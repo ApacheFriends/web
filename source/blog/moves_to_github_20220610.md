@@ -22,4 +22,4 @@ We are excited to continue the work on XAMPP and are looking forward to the comm
 
 We would like to hear your feedback to plan the next major features and improvements for the project. Please [fill this anonymous form](https://forms.gle/pYHwajDY1mLB98FV8) to help us!
 
-In addition, you can post any questions or suggestions into the [Apache Friends forums](https://community.apachefriends.org/f/).
+In addition, you can post any questions or suggestions into the [Apache Friends forums](https://github.com/orgs/ApacheFriends/discussions).

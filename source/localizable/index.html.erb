@@ -72,12 +72,12 @@ keywords: xampp, apache, php, perl, mysql, open source distribution
     <p><%= t("XAMPP has been around for more than 10 years &ndash; there is a huge community behind it. You can get involved by joining our %{forums}, liking us on %{facebook}, or following our exploits on %{twitter}.",
       twitter: link_to("Twitter", "https://twitter.com/apachefriends"),
       facebook: link_to("Facebook", "https://www.facebook.com/we.are.xampp"),
-      forums: link_to(t("Forums"), "https://community.apachefriends.org")
+      forums: link_to(t("Forums"), "https://github.com/orgs/ApacheFriends/discussions")
     ) %></p>
   </div>
   <div id="discussions" class="large-4 columns" data-feed-url="<%= forum_feed_url %>">
     <h3><%= t('Recent Discussions') %></h3>
-    <p>Loading discussions&hellip;</p>
+    <p><%= link_to(t("Forums"), settings.forum_domain) %></p>
     <ol class="no-number"></ol>
   </div>
 </div>
