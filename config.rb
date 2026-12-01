@@ -86,7 +86,7 @@ else
   DOMAIN = development? ? "http://localhost:4567" : "https://www.apachefriends.org"
 end
 
-FORUM_DOMAIN = "https://community.apachefriends.org/f"
+FORUM_DOMAIN = "https://github.com/orgs/ApacheFriends/discussions"
 
 set :domain, DOMAIN
 set :forum_domain, FORUM_DOMAIN
@@ -95,10 +95,8 @@ set :forum_post_count, 2
 require 'documentation'
 activate :documentation, :source => "#{source}/docs"
 
-FORUM_FEEDS = {
-  :en => FORUM_DOMAIN + '/feed.php?f=16',
-  :de => FORUM_DOMAIN + '/feed.php?f=4'
-}
+# GitHub Discussions does not provide a phpBB-style feed.php endpoint.
+FORUM_FEEDS = {}
 
 STACKS = {
   "WordPress" => "Blog",

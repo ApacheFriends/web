@@ -24,6 +24,6 @@ We are happy to announce a new release of XAMPP for all supported platforms: [OS
 
 We also expanded the number of BitNami-packaged applications compatible with XAMPP. In addition to the previous ones (such as WordPress, Drupal, Joomla! or Moodle) it now includes PrestaShop, TestLink, Osclass and Zurmo. You can download free, one-click installers at [https://bitnami.com/stack/xampp](https://bitnami.com/stack/xampp) We plan to continue to expand the number of supported apps.
 
-Thanks to all users that posted issues in the forums. You can contribute to the Apache Friends project submitting your suggestions at [https://community.apachefriends.org/f/](https://community.apachefriends.org/f/)
+Thanks to all users that posted issues in the forums. You can contribute to the Apache Friends project submitting your suggestions at [https://github.com/orgs/ApacheFriends/discussions](https://github.com/orgs/ApacheFriends/discussions)
 
 Enjoy!

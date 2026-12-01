@@ -5,11 +5,12 @@ $(document).foundation();
 
 $(document).ready(function() {
   <% unless is_xampp? %>
-  // Load latest forum posts
+  // Load latest forum posts when a feed URL is configured
   var discussions = $('#discussions'), limit = <%= settings.forum_post_count %>;
-  if ( $('#discussions').length !== 0 ) {
+  var feedUrl = discussions.data('feed-url');
+  if ( discussions.length !== 0 && feedUrl ) {
     $.ajax({
-      url: discussions.data('feed-url') || "<%= settings.forum_domain %>/feed.php",
+      url: feedUrl,
       dataType: 'xml',
       success: function(xml) {
         $('> ol', discussions).empty(); $('> p', discussions).remove(); // clear any existing content

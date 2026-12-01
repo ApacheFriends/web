@@ -13,6 +13,6 @@ We are happy to announce a new release of XAMPP for all platforms! This is a min
 1.8.3-1 version (PHP 5.5 based)
 - Updated PHP to 5.5.3 version for Windows, Linux and OS X
 
-Our goal is to keep releasing new versions periodically and maintaining the stacks up-to-date. You can contribute to the Apache Friends project submitting your suggestions at <!-- m --><a class="postlink" href="https://community.apachefriends.org/f/">https://community.apachefriends.org/f/</a><!-- m -->
+Our goal is to keep releasing new versions periodically and maintaining the stacks up-to-date. You can contribute to the Apache Friends project submitting your suggestions at <!-- m --><a class="postlink" href="https://github.com/orgs/ApacheFriends/discussions">https://github.com/orgs/ApacheFriends/discussions</a><!-- m -->
 
 Enjoy!

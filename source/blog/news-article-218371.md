@@ -23,6 +23,6 @@ We are happy to announce a new release of XAMPP for all platforms! This is a min
 - Change Apache and ProFTP users to "daemon" on Linux. The previous "nobody" user does not exist on some Linux distributions by default (i.e. CentOS).
 
 
-Our goal is to keep releasing new versions periodically and maintaining the stacks up-to-date. Old versions are still archived in case you need them. Thanks to all users that posted issues in the forums. You can contribute to the Apache Friends project submitting your suggestions at <!-- m --><a class="postlink" href="https://community.apachefriends.org/f/">https://community.apachefriends.org/f/</a><!-- m -->
+Our goal is to keep releasing new versions periodically and maintaining the stacks up-to-date. Old versions are still archived in case you need them. Thanks to all users that posted issues in the forums. You can contribute to the Apache Friends project submitting your suggestions at <!-- m --><a class="postlink" href="https://github.com/orgs/ApacheFriends/discussions">https://github.com/orgs/ApacheFriends/discussions</a><!-- m -->
 
 Enjoy!

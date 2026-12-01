@@ -1635,8 +1635,8 @@ msgstr "Click 'OK' to save your changes."
 msgid "You should now be able to start Apache in XAMPP on port 80."
 msgstr "You should now be able to start Apache in XAMPP on port 80."
 
-msgid "For more information, refer to the 'Troubleshoot Apache Startup Problems' guide included with XAMPP or <a href='https://community.apachefriends.org/f/viewtopic.php?f=16&t=71620'>this forum post</a>."
-msgstr "For more information, refer to the 'Troubleshoot Apache Startup Problems' guide included with XAMPP or <a href='https://community.apachefriends.org/f/viewtopic.php?f=16&t=71620'>this forum post</a>."
+msgid "For more information, refer to the 'Troubleshoot Apache Startup Problems' guide included with XAMPP or <a href='https://github.com/orgs/ApacheFriends/discussions'>this forum post</a>."
+msgstr "For more information, refer to the 'Troubleshoot Apache Startup Problems' guide included with XAMPP or <a href='https://github.com/orgs/ApacheFriends/discussions'>this forum post</a>."
 
 msgid "How can I use Microsoft Edge to access local addresses under Windows 10?"
 msgstr "How can I use Microsoft Edge to access local addresses under Windows 10?"

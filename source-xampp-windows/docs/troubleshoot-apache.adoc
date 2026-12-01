@@ -2,7 +2,7 @@
 
 Are you having difficulty getting your Apache server started? Here is a list of common problems and their solutions.
 
-NOTE: The information in this document is based on https://community.apachefriends.org/f/viewtopic.php?f=16&t=69784[this ApacheFriends community forum thread]. 
+NOTE: The information in this document is based on https://github.com/orgs/ApacheFriends/discussions[this ApacheFriends community forum thread]. 
 
 == Port 80 in use by PID 4
 
@@ -32,7 +32,7 @@ This takes care of mapping the _localhost_ domain name to the local machine, whi
 
 NOTE: On some versions of Windows, you will not be able to edit the _C:\Windows\system32\drivers\etc\hosts_ file without administrator privileges. You can edit the file by right-clicking the Notepad icon and selected the "Run as administrator" menu option, then entering administrator credentials (if required) and clicking "OK" or "Yes" to proceed.
 
-TIP: If the problem persists even after performing these steps, it could be due to a problem with Microsoft Internet Information Services (IIS), with Windows Work Folders or with third-party services. https://community.apachefriends.org/f/viewtopic.php?f=16&t=69784[Refer to this page for alternative solutions].
+TIP: If the problem persists even after performing these steps, it could be due to a problem with Microsoft Internet Information Services (IIS), with Windows Work Folders or with third-party services. https://github.com/orgs/ApacheFriends/discussions[Refer to this page for alternative solutions].
 
 == Ports 80 and 443 in use by Skype
 
