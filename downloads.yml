@@ -1,105 +1,171 @@
 windows:
+  - version: 8.2.36
+    php_version: 8.2.36
+    whats_included: "Apache 2.4.72, MariaDB 10.11.20, PHP 8.2.36, phpMyAdmin 5.2.3, OpenSSL 3.6.5, XAMPP Control Panel 3.2.4, Webalizer 2.23-04, Mercury Mail Transport System 4.63, FileZilla FTP Server 1.12.6, Tomcat 8.5.99 (with mod_proxy_ajp as connector), Strawberry Perl 5.42.3.1 Portable"
+    requirements: "Windows 2008, 2012, Vista, 7, 8, 10, 11 (Important: XP or 2003 not supported)"
+    downloads:
+      x64:
+        checksum_md5: 4c716fc61d1a4c82adcee3c5981e378a
+        checksum_sha1: dd127469a36259c6c0e53ad054f154d1cf6e10d6
+        checksum_sha256: 452bae16cf0b4d495b78f04ddc19ccb0698d4c52999787d92387ed939ac2e66e
+        size: "186 Mb"
+        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Windows/8.2.36/xampp-windows-x64-8.2.36-2-VC16-installer.exe"
   - version: 8.3.37
     php_version: 8.3.37
-    whats_included: "Apache 2.4.71, MariaDB 10.11.19, PHP 8.3.37, phpMyAdmin 5.2.3, OpenSSL 3.6.5, XAMPP Control Panel 3.2.4, Webalizer 2.23-04, Mercury Mail Transport System 4.63, FileZilla FTP Server 0.9.41, Tomcat 8.5.99 (with mod_proxy_ajp as connector), Strawberry Perl 5.42.2.1 Portable"
+    whats_included: "Apache 2.4.72, MariaDB 10.11.20, PHP 8.3.37, phpMyAdmin 5.2.3, OpenSSL 3.6.5, XAMPP Control Panel 3.2.4, Webalizer 2.23-04, Mercury Mail Transport System 4.63, FileZilla FTP Server 0.9.41, Tomcat 8.5.99 (with mod_proxy_ajp as connector), Strawberry Perl 5.42.3.1 Portable"
     requirements: 'Windows 2008, 2012, Vista, 7, 8, 10, 11 (Important: XP or 2003 not supported)'
     downloads:
       x64:
-        checksum_md5: 090de128936efd3d85796bf6c99274f8
-        checksum_sha1: b424d857091a774af2b4e8da5428e0426ed55110
-        checksum_sha256: 10bac17ff0be4cedc6e58d2ea880299d7a3ec8bbb51a3ec1f8e4b7a0c0cfdc06
-        size: "190 Mb"
-        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Windows/8.3.37/xampp-windows-x64-8.3.37-0-VC16-installer.exe"
+        checksum_md5: 68a1286d88ec958d7f2f27c113c71b0a
+        checksum_sha1: d21758e753763f204338639980f81c28ca7e4703
+        checksum_sha256: 0295f7a0bffa3fcb316b217d489a7f6e91f445aedcc921d31aa594b0f111073f
+        size: "197 Mb"
+        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Windows/8.3.37/xampp-windows-x64-8.3.37-2-VC16-installer.exe"
   - version: 8.4.28
     php_version: 8.4.28
-    whats_included: "Apache 2.4.71, MariaDB 10.11.19, PHP 8.4.28, phpMyAdmin 5.2.3, OpenSSL 3.6.5, XAMPP Control Panel 3.2.4, Webalizer 2.23-04, Mercury Mail Transport System 4.63, FileZilla FTP Server 0.9.41, Tomcat 8.5.99 (with mod_proxy_ajp as connector), Strawberry Perl 5.42.2.1 Portable"
+    whats_included: "Apache 2.4.72, MariaDB 10.11.20, PHP 8.4.28, phpMyAdmin 5.2.3, OpenSSL 3.6.5, XAMPP Control Panel 3.2.4, Webalizer 2.23-04, Mercury Mail Transport System 4.63, FileZilla FTP Server 0.9.41, Tomcat 8.5.99 (with mod_proxy_ajp as connector), Strawberry Perl 5.42.3.1 Portable"
     requirements: 'Windows 2008, 2012, Vista, 7, 8, 10, 11 (Important: XP or 2003 not supported)'
     downloads:
       x64:
-        checksum_md5: ca57754ff6cb034f500ca4c6be0f91cb
-        checksum_sha1: 3f3344e7efe586013ee8d17f30e5b1f2df5bd931
-        checksum_sha256: 814568e2134633b98f6a4c02423472cf7a0c6c92f1f07bd0ae3486d205f76abb
-        size: "192 Mb"
-        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Windows/8.4.28/xampp-windows-x64-8.4.28-0-VS17-installer.exe"
+        checksum_md5: ff0324a38bc4478bd404aa49d84bc419
+        checksum_sha1: 8f676f7c20b7408cdc57f2b6fc39bb19216616d4
+        checksum_sha256: b375e851869e9c03e5f4f62af96d03647b0e0299b32b9e459a426de9f289412a
+        size: "199 Mb"
+        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Windows/8.4.28/xampp-windows-x64-8.4.28-2-VS17-installer.exe"
   - version: 8.5.13
     php_version: 8.5.13
-    whats_included: "Apache 2.4.71, MariaDB 10.11.19, PHP 8.5.13, phpMyAdmin 5.2.3, OpenSSL 3.6.5, XAMPP Control Panel 3.2.4, Webalizer 2.23-04, Mercury Mail Transport System 4.63, FileZilla FTP Server 0.9.41, Tomcat 8.5.99 (with mod_proxy_ajp as connector), Strawberry Perl 5.42.2.1 Portable"
+    whats_included: "Apache 2.4.72, MariaDB 10.11.20, PHP 8.5.13, phpMyAdmin 5.2.3, OpenSSL 3.6.5, XAMPP Control Panel 3.2.4, Webalizer 2.23-04, Mercury Mail Transport System 4.63, FileZilla FTP Server 0.9.41, Tomcat 8.5.99 (with mod_proxy_ajp as connector), Strawberry Perl 5.42.3.1 Portable"
     requirements: 'Windows 2008, 2012, Vista, 7, 8, 10, 11 (Important: XP or 2003 not supported)'
     downloads:
       x64:
-        checksum_md5: b88f4fd2d775effe560a75957fd41502
-        checksum_sha1: d640ba84a330179856d2079943863c67cd5e17d8
-        checksum_sha256: c23b29639715d3a9800dc86b0274f6cacc4b5114556f474a84f42d4cbba7e640
-        size: "193 Mb"
-        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Windows/8.5.13/xampp-windows-x64-8.5.13-0-VS17-installer.exe"
+        checksum_md5: 79e5baf44dfb4de1ddfe085281e722e3
+        checksum_sha1: 30907be34cc01579f5fb1d7f50c428a7d64cb354
+        checksum_sha256: dd0dddac577a2bb9a3a0bbeadc3d52a64b5c822f2662f339c067451b5ef898a3
+        size: "200 Mb"
+        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Windows/8.5.13/xampp-windows-x64-8.5.13-2-VS17-installer.exe"
+  - version: 8.6.0
+    php_version: 8.6.0
+    whats_included: "Apache 2.4.72, MariaDB 10.11.20, PHP 8.6.0, phpMyAdmin 5.2.3, OpenSSL 3.6.5, XAMPP Control Panel 3.2.4, Webalizer 2.23-04, Mercury Mail Transport System 4.63, FileZilla FTP Server 1.12.6, Tomcat 8.5.99 (with mod_proxy_ajp as connector), Strawberry Perl 5.42.3.1 Portable"
+    requirements: "Windows 2008, 2012, Vista, 7, 8, 10, 11 (Important: XP or 2003 not supported)"
+    downloads:
+      x64:
+        checksum_md5: 4411462d4294bca82f55a9e206624180
+        checksum_sha1: 88e800affd9096e24095d5cde1a6baf0fcbc54c3
+        checksum_sha256: 7224d4d9a38b296d668a306e4c26c4d045cf9d24c32b5ac9ace4fad57ebfdc1f
+        size: "199 Mb"
+        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Windows/8.6.0/xampp-windows-x64-8.6.0-2-VS18-installer.exe"
 linux-x64:
-  - version: 8.3.37
-    php_version: 8.3.37
-    whats_included: "Apache 2.4.71, MariaDB 10.11.19, PHP 8.3.37 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, IMAP C-Client 2007e, OpenLDAP (client) 2.7.2, mcrypt 2.5.8, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.33, libapreq 2.13, FPDF 1.7, ICU4C Library 66.1, APR 1.7.6, APR-utils 1.6.5"
+  - version: 8.2.36
+    php_version: 8.2.36
+    whats_included: "Apache 2.4.72, MariaDB 10.11.20, PHP 8.2.36 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, IMAP C-Client 2007e, OpenLDAP (client) 2.7.2, mcrypt 2.5.8, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.45, libapreq 2.13, FPDF 1.9, ICU4C Library 79.1, APR 1.7.6, APR-utils 1.6.5"
     requirements: "Most all distributions of Linux are supported, including Debian, RedHat, CentOS, Ubuntu, Fedora, Gentoo, Arch, SUSE."
     downloads:
       x64:
-        checksum_md5: fa875d42269b7e702eed083907d13abe
-        checksum_sha1: aede64f2961772d9b380fd67fc173e3666c46ffc
-        checksum_sha256: 80e78109b98b2621b5f9eb14c9cd091a57a5dc616c2f225735c8b2da854a31d1
+        checksum_md5: afe1c5e67ffe7eaf30e2a35ff42020d8
+        checksum_sha1: f29b92ace15614f69e784cd7b145ec4c034613d7
+        checksum_sha256: ae30a467f431ccfc299e9452837232998803fccd6dc43716c064c8a407bc2eca
+        size: "167 Mb"
+        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Linux/8.2.36/xampp-linux-x64-8.2.36-2-installer.run"
+  - version: 8.3.37
+    php_version: 8.3.37
+    whats_included: "Apache 2.4.72, MariaDB 10.11.20, PHP 8.3.37 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, IMAP C-Client 2007e, OpenLDAP (client) 2.7.2, mcrypt 2.5.8, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.45, libapreq 2.13, FPDF 1.7, ICU4C Library 66.1, APR 1.7.6, APR-utils 1.6.5"
+    requirements: "Most all distributions of Linux are supported, including Debian, RedHat, CentOS, Ubuntu, Fedora, Gentoo, Arch, SUSE."
+    downloads:
+      x64:
+        checksum_md5: 6e03ae05105cb316ac8658f61298e6b0
+        checksum_sha1: 094b23b8f2a8e708697b419ddeac570deb36ec9a
+        checksum_sha256: 8d5dca9b019418f01dc7a21c16e36d1f98be3e44279babeb6d2e0af583f86859
+        size: "167 Mb"
+        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Linux/8.3.37/xampp-linux-x64-8.3.37-2-installer.run"
+  - version: 8.4.28
+    php_version: 8.4.28
+    whats_included: "Apache 2.4.72, MariaDB 10.11.20, PHP 8.4.28 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, IMAP C-Client 2007e, OpenLDAP (client) 2.7.2, mcrypt 2.5.8, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.45, libapreq 2.13, FPDF 1.7, ICU4C Library 66.1, APR 1.7.6, APR-utils 1.6.5"
+    requirements: "Most all distributions of Linux are supported, including Debian, RedHat, CentOS, Ubuntu, Fedora, Gentoo, Arch, SUSE."
+    downloads:
+      x64:
+        checksum_md5: 4c0bf14189a4494bdca1698aaffba69d
+        checksum_sha1: 5994c776408dd0990ef9ad1bea5192fe6848c6d8
+        checksum_sha256: bea88c7ab31e8de8723e3b82bb3d340aa01b59b722bd740759a3019b5a2d6af8
         size: "169 Mb"
-        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Linux/8.3.37/xampp-linux-x64-8.3.37-0-installer.run"
-  - version: 8.4.28
-    php_version: 8.4.28
-    whats_included: "Apache 2.4.71, MariaDB 10.11.19, PHP 8.4.28 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, IMAP C-Client 2007e, OpenLDAP (client) 2.7.2, mcrypt 2.5.8, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.33, libapreq 2.13, FPDF 1.7, ICU4C Library 66.1, APR 1.7.6, APR-utils 1.6.5"
-    requirements: "Most all distributions of Linux are supported, including Debian, RedHat, CentOS, Ubuntu, Fedora, Gentoo, Arch, SUSE."
-    downloads:
-      x64:
-        checksum_md5: e01eb6abcfbfcaf50536ba4f6088b21c
-        checksum_sha1: aec20160e73f3ae11f8672cebde5e51979f6cd4f
-        checksum_sha256: 324d0b6caa7898e9dd634339356e3c4677644da3195545ff57ce2080de6b4535
-        size: "171 Mb"
-        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Linux/8.4.28/xampp-linux-x64-8.4.28-0-installer.run"
+        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Linux/8.4.28/xampp-linux-x64-8.4.28-2-installer.run"
   - version: 8.5.13
     php_version: 8.5.13
-    whats_included: "Apache 2.4.71, MariaDB 10.11.19, PHP 8.5.13 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, IMAP C-Client 2007e, OpenLDAP (client) 2.7.2, mcrypt 2.5.8, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.33, libapreq 2.13, FPDF 1.7, ICU4C Library 66.1, APR 1.7.6, APR-utils 1.6.5"
+    whats_included: "Apache 2.4.72, MariaDB 10.11.20, PHP 8.5.13 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, IMAP C-Client 2007e, OpenLDAP (client) 2.7.2, mcrypt 2.5.8, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.45, libapreq 2.13, FPDF 1.7, ICU4C Library 66.1, APR 1.7.6, APR-utils 1.6.5"
     requirements: "Most all distributions of Linux are supported, including Debian, RedHat, CentOS, Ubuntu, Fedora, Gentoo, Arch, SUSE."
     downloads:
       x64:
-        checksum_md5: 9390d025aed5c1ed59d57ec372b111c0
-        checksum_sha1: c63397cd18f224c4e4cfffccd5671228e3306f85
-        checksum_sha256: 549e52357f6f75a5a3e0b167697d5ee6682187fce4f823ff07bcc9f031a52777
+        checksum_md5: 88343d81663a947f588e3942442f4c84
+        checksum_sha1: 76867b7fbfc8565b92d8c88bba28b713ba89ecc2
+        checksum_sha256: 4608e6af4ede7461cf85b498864655d56b8248b138c7db55c302773ccc36131f
         size: "175 Mb"
-        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Linux/8.5.13/xampp-linux-x64-8.5.13-0-installer.run"
+        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Linux/8.5.13/xampp-linux-x64-8.5.13-2-installer.run"
+  - version: 8.6.0
+    php_version: 8.6.0
+    whats_included: "Apache 2.4.72, MariaDB 10.11.20, PHP 8.6.0 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, IMAP C-Client 2007e, OpenLDAP (client) 2.7.2, mcrypt 2.5.8, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.45, libapreq 2.13, FPDF 1.9, ICU4C Library 79.1, APR 1.7.6, APR-utils 1.6.5"
+    requirements: "Most all distributions of Linux are supported, including Debian, RedHat, CentOS, Ubuntu, Fedora, Gentoo, Arch, SUSE."
+    downloads:
+      x64:
+        checksum_md5: e4aa37fbc6055182a23e6ba8678ae19f
+        checksum_sha1: 871e39c26154f40ff9ef7f221c9681773f64d2cf
+        checksum_sha256: db83792ebc302b3fdf8379e64df74b6cdaa3da186e161afc919e0831e61d86a9
+        size: "173 Mb"
+        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Linux/8.6.0/xampp-linux-x64-8.6.0-2-installer.run"
 apple:
+  - version: 8.2.36
+    php_version: 8.2.36
+    whats_included: "Apache 2.4.72, MariaDB 10.11.20, PHP 8.2.36 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, OpenLDAP (client) 2.7.2, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.33, libapreq 2.13, FPDF 1.9, ICU4C Library 79.1, APR 1.7.6, APR-utils 1.6.5"
+    requirements: "Mac OS X 10.6 or later."
+    downloads:
+      arm64:
+        checksum_md5: 8dc42f75d98298dfbbced63a99875d4e
+        checksum_sha1: b87f43f3edbe3ba3e1f4163f2121531abba5a970
+        checksum_sha256: f08e35427ecd0202747a20baaadeb9af16abaa2618973a6bea6858e04c71ba27
+        size: "166 Mb"
+        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Mac%20OS%20X/8.2.36/xampp-osx-arm64-8.2.36-2-installer.dmg"
   - version: 8.3.37
     php_version: 8.3.37
-    whats_included: "Apache 2.4.71, MariaDB 10.11.19, PHP 8.3.37 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, OpenLDAP (client) 2.7.2, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.33, libapreq 2.13, FPDF 1.7, ICU4C Library 66.1, APR 1.7.6, APR-utils 1.6.5"
+    whats_included: "Apache 2.4.72, MariaDB 10.11.20, PHP 8.3.37 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, OpenLDAP (client) 2.7.2, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.45, libapreq 2.13, FPDF 1.7, ICU4C Library 66.1, APR 1.7.6, APR-utils 1.6.5"
     requirements: "Mac OS X 10.6 or later."
     downloads:
       arm64:
-        checksum_md5: 9e5268ff5537206ff5e1c9596a0a2a36
-        checksum_sha1: 1f8404aa5ff3b5bc049486a8132132d4c80bcbe4
-        checksum_sha256: b05565ee3abf8579da3f077ccf35a80a8f8ba67b6d869af761da87ef46940315
-        size: "164 Mb"
-        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Mac%20OS%20X/8.3.37/xampp-osx-arm64-8.3.37-0-installer.dmg"
+        checksum_md5: 98b9f8c2b1b9017ad6be65b8faa56a3d
+        checksum_sha1: 0e3cc465dae717dbce6358e188c93e2c75efe656
+        checksum_sha256: 692d6c5937d56e15b81154ff2937e7d746e0062f15486e4ca11b247791003c45
+        size: "166 Mb"
+        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Mac%20OS%20X/8.3.37/xampp-osx-arm64-8.3.37-2-installer.dmg"
   - version: 8.4.28
     php_version: 8.4.28
-    whats_included: "Apache 2.4.71, MariaDB 10.11.19, PHP 8.4.28 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, OpenLDAP (client) 2.7.2, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.33, libapreq 2.13, FPDF 1.7, ICU4C Library 66.1, APR 1.7.6, APR-utils 1.6.5"
+    whats_included: "Apache 2.4.72, MariaDB 10.11.20, PHP 8.4.28 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, OpenLDAP (client) 2.7.2, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.45, libapreq 2.13, FPDF 1.7, ICU4C Library 66.1, APR 1.7.6, APR-utils 1.6.5"
     requirements: "Mac OS X 10.6 or later."
     downloads:
       arm64:
-        checksum_md5: fdd99bc725b6e11fe10bc68d1f35e71e
-        checksum_sha1: 94c59999659013072c4fdaa48a0f4187b1f8d25a
-        checksum_sha256: 8b09f59777fc1511c0fd7b5c54cedf33065f76b9a109defff8ad3b8ae3c37ada
+        checksum_md5: ae645a02a9916db4fb6da75cac3fc7ba
+        checksum_sha1: 11cffa9295ed632b19fb5e0fd169a7912725d8be
+        checksum_sha256: bfb6b4886843efa3c9204e91af49a6861c1cc54f917925221bbca2c7be222c5a
         size: "167 Mb"
-        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Mac%20OS%20X/8.4.28/xampp-osx-arm64-8.4.28-0-installer.dmg"
+        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Mac%20OS%20X/8.4.28/xampp-osx-arm64-8.4.28-2-installer.dmg"
   - version: 8.5.13
     php_version: 8.5.13
-    whats_included: "Apache 2.4.71, MariaDB 10.11.19, PHP 8.5.13 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, OpenLDAP (client) 2.7.2, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.33, libapreq 2.13, FPDF 1.7, ICU4C Library 66.1, APR 1.7.6, APR-utils 1.6.5"
+    whats_included: "Apache 2.4.72, MariaDB 10.11.20, PHP 8.5.13 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, OpenLDAP (client) 2.7.2, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.45, libapreq 2.13, FPDF 1.7, ICU4C Library 66.1, APR 1.7.6, APR-utils 1.6.5"
     requirements: "Mac OS X 10.6 or later."
     downloads:
       arm64:
-        checksum_md5: 055ab26f6d8f3698d2cafcc0c43b4542
-        checksum_sha1: b848430a4d28c3fa538c165bd8ea86e6e0a672ba
-        checksum_sha256: 1a0579ff260a7c61cff20c3d889e4256232d43e71b0a9bf3fdea2ef7ab4170d1
-        size: "167 Mb"
-        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Mac%20OS%20X/8.5.13/xampp-osx-arm64-8.5.13-0-installer.dmg"
+        checksum_md5: 1f2afb33af4086253fd46cc5459e4df9
+        checksum_sha1: f4fd4cfb9a5d4db4338b1e3d1f72d306d643220e
+        checksum_sha256: d3981394b58b51f39f9caa0d5aa9a20cafe8c977e0f37a7f02c726b29e3c62b2
+        size: "169 Mb"
+        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Mac%20OS%20X/8.5.13/xampp-osx-arm64-8.5.13-2-installer.dmg"
+  - version: 8.6.0
+    php_version: 8.6.0
+    whats_included: "Apache 2.4.72, MariaDB 10.11.20, PHP 8.6.0 & PEAR + SQLite 3.54.01 + multibyte (mbstring) support, Perl 5.44.0, ProFTPD 1.3.9e, phpMyAdmin 5.2.3, OpenSSL 3.6.5, GD 2.3.3, Freetype2 2.15.0, libpng 1.6.59, gdbm 1.8.3, zlib 1.4, expat 2.9.0, Sablotron 1.0.3, libxml 2.9.0, Webalizer 2.23-05, pdf class 0.11.7, ncurses 6.6, pdf class 0.11.7, mod_perl 2.0.13, FreeTDS 1.5.16, gettext 0.19.8.1, OpenLDAP (client) 2.7.2, mhash 0.9.9.9, cUrl 8.23.0, libxslt 1.1.33, libapreq 2.13, FPDF 1.9, ICU4C Library 79.1, APR 1.7.6, APR-utils 1.6.5"
+    requirements: "Mac OS X 10.6 or later."
+    downloads:
+      arm64:
+        checksum_md5: 81b5d3b417a8de41efce226e28ce250e
+        checksum_sha1: 10d80ba0ca9386f560e2f820b2bd51f2cff0925b
+        checksum_sha256: 83d580bf0d2710c07d1293356515b5ff68077dc7fe13163460d47d65fabd2b67
+        size: "171 Mb"
+        url: "http://downloads.sourceforge.net/project/xampp/XAMPP%20Mac%20OS%20X/8.6.0/xampp-osx-arm64-8.6.0-2-installer.dmg"
 browsers:
   - version: 8.3.12
     php_version: 8.3.12
