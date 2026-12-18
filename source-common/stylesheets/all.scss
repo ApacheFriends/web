@@ -402,9 +402,17 @@ ul#downloads {
 
       td {
         ul.inline-list {
+          white-space: nowrap;
+          li {
+            float: none;
+            display: inline-block;
+          }
           li:last-child {
             margin-right: 0;
           }
+        }
+        &:last-child {
+          white-space: nowrap;
         }
       }
 
@@ -412,6 +420,7 @@ ul#downloads {
         margin: 0 0 5px 5px;
         padding: 7px;
         font-size: 0.9em;
+        white-space: nowrap;
 
         &:last-child {
           margin-bottom: 0;
