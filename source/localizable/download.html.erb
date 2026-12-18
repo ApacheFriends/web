@@ -39,6 +39,9 @@ keywords: xampp, apache, php, perl, mysql, windows, linux, osx
                       <ul class="inline-list">
                         <li><span data-tooltip class="has-tip" title="<%= download["checksum_md5"] %>">md5</span></li>
                         <li><span data-tooltip class="has-tip" title="<%= download["checksum_sha1"] %>">sha1</span></li>
+                        <% if download["checksum_sha256"] %>
+                          <li><span data-tooltip class="has-tip" title="<%= download["checksum_sha256"] %>">sha256</span></li>
+                        <% end %>
                       </ul>
                     </td>
                     <td class="text-right">
